@@ -188,7 +188,7 @@
         0,
         0,
         9,
-        16,
+        15,
         16,
         22,
         22,
@@ -348,7 +348,7 @@
         0,
         0,
         9,
-        16,
+        15,
         16,
         22,
         22,
@@ -358,18 +358,18 @@
       ]
     },
     "totals": {
-      "events": 96,
+      "events": 95,
       "issues_opened": 0,
       "issues_closed": 0,
       "prs_opened": 0,
       "prs_closed": 0,
-      "pushes": 96
+      "pushes": 95
     },
     "event_limit_reached": true,
     "contributors": [
       {
         "login": "chunma-san",
-        "commits": 1176
+        "commits": 1178
       }
     ]
   }
