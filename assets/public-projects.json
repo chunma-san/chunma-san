@@ -187,7 +187,7 @@
         0,
         0,
         0,
-        9,
+        8,
         10,
         30,
         14,
@@ -347,7 +347,7 @@
         0,
         0,
         0,
-        9,
+        8,
         10,
         14,
         14,
@@ -358,18 +358,18 @@
       ]
     },
     "totals": {
-      "events": 109,
+      "events": 108,
       "issues_opened": 0,
       "issues_closed": 0,
       "prs_opened": 0,
       "prs_closed": 0,
-      "pushes": 93
+      "pushes": 92
     },
     "event_limit_reached": true,
     "contributors": [
       {
         "login": "chunma-san",
-        "commits": 1439
+        "commits": 1440
       }
     ]
   }
