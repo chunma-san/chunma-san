@@ -186,7 +186,7 @@
         0,
         0,
         0,
-        1,
+        0,
         9,
         11,
         30,
@@ -346,7 +346,7 @@
         0,
         0,
         0,
-        1,
+        0,
         9,
         11,
         14,
@@ -358,12 +358,12 @@
       ]
     },
     "totals": {
-      "events": 109,
+      "events": 108,
       "issues_opened": 0,
       "issues_closed": 0,
       "prs_opened": 0,
       "prs_closed": 0,
-      "pushes": 93
+      "pushes": 92
     },
     "event_limit_reached": true,
     "contributors": [
