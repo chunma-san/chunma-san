@@ -188,7 +188,7 @@
         0,
         1,
         7,
-        22,
+        21,
         14,
         16,
         19,
@@ -358,7 +358,7 @@
       ]
     },
     "totals": {
-      "events": 107,
+      "events": 106,
       "issues_opened": 0,
       "issues_closed": 0,
       "prs_opened": 0,
