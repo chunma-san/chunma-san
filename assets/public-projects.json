@@ -192,8 +192,8 @@
         15,
         8,
         20,
-        14,
-        6,
+        15,
+        7,
         0
       ],
       "issues_opened": [
@@ -352,18 +352,18 @@
         15,
         8,
         20,
-        14,
-        6,
+        15,
+        7,
         0
       ]
     },
     "totals": {
-      "events": 95,
+      "events": 97,
       "issues_opened": 0,
       "issues_closed": 0,
       "prs_opened": 0,
       "prs_closed": 0,
-      "pushes": 95
+      "pushes": 97
     },
     "event_limit_reached": true,
     "contributors": [
