@@ -33,14 +33,6 @@
       "archived": false
     },
     {
-      "name": "chunma-san/chunma-website",
-      "url": "https://github.com/chunma-san/chunma-website",
-      "description": "My personal website: black and crimson ASCII terminal, library, and public projects.",
-      "language": "JavaScript",
-      "fork": false,
-      "archived": false
-    },
-    {
       "name": "chunma-san/lnreader-arabic-plugins",
       "url": "https://github.com/chunma-san/lnreader-arabic-plugins",
       "description": "Arabic-only LNReader plugin catalog, source maintenance and daily live checks.",
@@ -286,11 +278,6 @@
       "pushes": 0
     },
     "event_limit_reached": true,
-    "contributors": [
-      {
-        "login": "chunma-san",
-        "commits": 7
-      }
-    ]
+    "contributors": []
   }
 }
