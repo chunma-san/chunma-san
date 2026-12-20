@@ -62,3 +62,9 @@ Building self-hosted tools, Discord integrations and practical automation. Alway
 
 
 <!-- CAT-COUNTER:END -->
+
+<!-- owner-license:start -->
+## Owner license
+
+[MITNC-1.0](LICENSE) applies to original work controlled by [chunma-san](https://github.com/chunma-san). See [LICENSING.md](LICENSING.md) for scope, third-party notices and earlier grants.
+<!-- owner-license:end -->
