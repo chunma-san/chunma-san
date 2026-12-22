@@ -105,7 +105,7 @@
         5,
         0,
         0,
-        0,
+        1,
         0
       ],
       "issues_opened": [
@@ -265,17 +265,17 @@
         5,
         0,
         0,
-        0,
+        1,
         0
       ]
     },
     "totals": {
-      "events": 5,
+      "events": 6,
       "issues_opened": 0,
       "issues_closed": 0,
       "prs_opened": 0,
       "prs_closed": 0,
-      "pushes": 5
+      "pushes": 6
     },
     "event_limit_reached": true,
     "contributors": []
